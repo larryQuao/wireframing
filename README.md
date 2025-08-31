@@ -103,3 +103,219 @@ Even though wireframes are low-fidelity, they should indicate the intended funct
 - A **shopping cart icon** in the header showing the number of selected items.  
 
 ---
+
+## Types of Wireframes
+
+Wireframes can be classified into two main types based on their level of detail and purpose in the design process:  
+**Low-Fidelity Wireframes** and **High-Fidelity Wireframes**.
+
+---
+
+### 1. Low-Fidelity Wireframes
+Low-fidelity (lo-fi) wireframes are **basic, simplified sketches** of a design.  
+They focus on structure, layout, and flow without worrying about styling, colors, or detailed visuals.
+
+**Characteristics:**
+- Simple shapes and lines (often grayscale).  
+- Placeholder text ("Lorem ipsum") or boxes to represent content.  
+- No branding or detailed images.  
+- Hand-drawn or created with simple digital tools.  
+
+**When to Use:**
+- Early in the design process, during brainstorming or ideation.  
+- To quickly communicate concepts to stakeholders.  
+- For testing **information hierarchy** and **user flows** without distractions.  
+
+**Example Use Case:**  
+Sketching a mobile app’s main screen layout to decide where the navigation bar, content blocks, and buttons should go.
+
+---
+
+### 2. High-Fidelity Wireframes
+High-fidelity (hi-fi) wireframes are **detailed and polished** representations of a design.  
+They include typography, colors, spacing, and sometimes interactive elements.
+
+**Characteristics:**
+- Detailed content and real text (instead of placeholders).  
+- Use of actual images, icons, and branding.  
+- Pixel-accurate spacing and alignment.  
+- May include interactive prototypes (clickable links, transitions).  
+
+**When to Use:**
+- Later in the design process, after feedback on lo-fi wireframes.  
+- To validate **look and feel** with stakeholders.  
+- For usability testing where visual detail impacts user experience.  
+- Before handing off designs to developers.  
+
+**Example Use Case:**  
+Designing a near-final homepage in Figma or Sketch with the real color scheme, logo, fonts, and clickable navigation for user testing.
+
+---
+
+### Summary Comparison
+
+| Feature              | Low-Fidelity Wireframes                          | High-Fidelity Wireframes                          |
+|----------------------|--------------------------------------------------|--------------------------------------------------|
+| **Focus**            | Structure, layout, flow                          | Visual detail, branding, interactivity           |
+| **Appearance**       | Rough, grayscale, sketch-like                    | Polished, detailed, color-rich                   |
+| **Content**          | Placeholder text/images                          | Real text, images, icons                         |
+| **Tools**            | Paper, Whiteboard, simple digital apps           | Figma, Sketch, Adobe XD, Axure                  |
+| **Stage of Use**     | Early design / brainstorming                     | Later stages / usability testing / developer handoff |
+| **Speed**            | Fast to create and iterate                       | Slower, requires more detail and precision       |
+
+---
+
+# Wireframing Tools
+
+Wireframing can be done with a variety of tools, ranging from simple pen-and-paper sketches to sophisticated digital design platforms.  
+The choice of tool depends on the fidelity of the wireframe, the stage of the design process, and the level of collaboration required.
+
+---
+
+## Common Wireframing Tools
+
+1. **Paper & Whiteboard**  
+   - Quick, informal, and flexible.  
+   - Ideal for brainstorming and low-fidelity wireframes.  
+
+2. **Balsamiq**  
+   - Specializes in low-fidelity wireframes with a sketch-like aesthetic.  
+   - Encourages focus on structure rather than visual detail.  
+
+3. **Adobe XD / Sketch**  
+   - Digital design tools that allow for both wireframing and prototyping.  
+   - Suitable for higher-fidelity designs.  
+
+4. **Axure RP**  
+   - Advanced tool for interactive and dynamic wireframes.  
+   - Good for complex systems with conditional flows.  
+
+5. **Figma**  
+   - Cloud-based, collaborative tool widely used for both wireframing and high-fidelity design.  
+   - Powerful for teams working in real-time.  
+
+---
+
+## Figma as a Wireframing Tool
+
+**Figma** is one of the most popular tools for wireframing and UI/UX design due to its accessibility, collaboration features, and ease of use.  
+
+### Key Features:
+- **Cloud-Based Collaboration:** Multiple users can work on the same wireframe in real-time, similar to Google Docs.  
+- **Cross-Platform Access:** Works directly in the browser, with desktop and mobile apps available.  
+- **Component System:** Reusable design elements (buttons, nav bars, forms) speed up the wireframing process.  
+- **Vector Editing:** Allows precise control for both low-fidelity wireframes and high-fidelity prototypes.  
+- **Plugins & Widgets:** Extend functionality with plugins for icons, stock images, accessibility checks, etc.  
+- **Version History:** Tracks changes, making it easy to revert to previous iterations.  
+
+### Why Figma is Useful for Wireframing:
+- **Flexibility:** Can handle both lo-fi and hi-fi wireframes in the same platform.  
+- **Collaboration-Friendly:** Perfect for remote teams and agile workflows.  
+- **Low Barrier to Entry:** Easy to learn for beginners, yet powerful enough for professionals.  
+- **Unified Workflow:** Wireframing, prototyping, and design handoff can all happen in Figma, reducing tool-switching.  
+
+**Example Use Case:**  
+A design team uses Figma to sketch low-fidelity wireframes during a sprint planning session, refine them into high-fidelity prototypes, and then share them with developers for implementation—all within the same platform.
+
+---
+
+## Benefits of Wireframing in Software Development
+
+Wireframing plays a crucial role in the software development lifecycle by bridging the gap between **idea and implementation**.  
+It provides clarity, reduces risks, and helps align designers, developers, and stakeholders around a shared vision.
+
+---
+
+### 1. Guides the Design Process
+Wireframes act as a **blueprint** for the product, guiding the overall design process step by step.
+
+- **Clarifies Requirements:** Ensures functional and non-functional requirements are translated into visual layouts.  
+- **Defines Information Hierarchy:** Establishes what content or features should be prioritized on each screen.  
+- **Reduces Design Ambiguity:** Prevents misinterpretations by giving all parties a clear view of structure and flow.  
+
+**Example:**  
+In an e-commerce platform, a wireframe can define where the search bar, product grid, and checkout button should be placed before visual design begins.
+
+---
+
+### 2. Facilitates Communication Among Team Members
+Wireframes serve as a **common language** between designers, developers, and business stakeholders.
+
+- **For Designers:** Wireframes highlight the skeleton of the product, enabling them to focus on usability before aesthetics.  
+- **For Developers:** Provide a reference for functionality, interactions, and expected behaviors.  
+- **For Stakeholders:** Make abstract ideas tangible, allowing them to validate requirements early.  
+
+**Example:**  
+During a sprint planning meeting, a wireframe of a dashboard helps the **product owner** explain priorities, the **designer** refine layout, and the **developer** understand necessary data connections.
+
+---
+
+### 3. Saves Time and Resources
+- Iterating on wireframes is faster and less expensive than redesigning full prototypes or coded features.  
+- Identifying usability issues at the wireframing stage prevents costly rework later in development.  
+
+---
+
+### 4. Supports User-Centered Design
+- By visualizing the user flow early, wireframes ensure that the **end-user experience** is prioritized.  
+- Helps teams conduct usability tests even before investing in high-fidelity designs.  
+
+---
+
+## Real-World Scenario: Wireframing Preventing Usability Issues
+
+Wireframing is not just a design exercise—it can **uncover usability problems early** in the process, saving time, money, and effort.  
+Let’s look at a real-world example:
+
+---
+
+### Scenario: E-commerce Checkout Flow
+
+A design team was tasked with creating the checkout flow for an e-commerce platform.  
+During the wireframing stage, the following usability issues were identified:
+
+1. **Too Many Steps in Checkout:**  
+   The initial wireframe showed that users had to navigate through **five separate screens** (cart → shipping → billing → review → payment confirmation).  
+   Stakeholders worried this might lead to **cart abandonment**.
+
+2. **Hidden Shipping Options:**  
+   The wireframe revealed that shipping choices were tucked under a dropdown menu, which testers overlooked in early feedback sessions.  
+   This could cause confusion or missed selections.
+
+---
+
+### Resolution Through Wireframing
+
+- **Checkout Flow Simplified:**  
+  The team consolidated five screens into **two main steps**:  
+  - Step 1: Cart, shipping, and billing  
+  - Step 2: Payment and confirmation  
+  This streamlined flow was tested in wireframes before moving to design.
+
+- **Visible Shipping Options:**  
+  Instead of hiding shipping choices, the wireframe was revised to show all options in a **clear, radio-button style list** on the same screen.  
+  This made selection intuitive and visible.
+
+---
+
+### Impact on the Final Product
+
+- **Reduced Cart Abandonment:**  
+  After launch, analytics showed a **17% decrease** in cart abandonment compared to industry averages.  
+
+- **Improved User Satisfaction:**  
+  Post-launch surveys reported that customers found the checkout process **"quick and easy."**
+
+- **Saved Development Costs:**  
+  Because the issues were discovered in the wireframing phase, no costly redesigns or recoding were required later.
+
+---
+
+## Conclusion: The Role of Wireframing
+
+This scenario demonstrates how wireframing is more than a preliminary step:  
+- It acts as a **risk-reduction tool**, uncovering usability challenges before development.  
+- It provides an **iterative and low-cost way** to validate design decisions.  
+- Most importantly, it ensures that the **final product is user-friendly, efficient, and aligned with user expectations**.  
+
+**Wireframing is not just sketching—it is the foundation for a successful, user-centered product design.**
